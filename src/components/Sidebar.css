@@ -1,0 +1,95 @@
+.page-layout {
+  display: flex;
+  height: calc(100vh - 85px);
+  overflow: hidden;
+  background-color: #050505;
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 2rem 5% !important;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+.gaming-sidebar {
+  background: #0a0a0c;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.gaming-sidebar.open {
+  width: 260px;
+  padding: 2rem 1.5rem;
+  border-right: 1px solid #1f1f23;
+  opacity: 1;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+.gaming-sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+.gaming-sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.gaming-sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+.gaming-sidebar::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.5);
+}
+
+.gaming-sidebar.closed {
+  width: 0;
+  padding: 0;
+  border-right: none;
+  opacity: 0;
+}
+
+.sidebar-eyebrow {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #888;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.875rem 1rem;
+  color: #a1a1aa;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
+  font-weight: 500;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+  transform: translateX(6px);
+  background: rgba(56, 189, 248, 0.1);
+  box-shadow: -4px 0 0 #38bdf8;
+  color: #f8fafc;
+}
+
+.sidebar-link:hover .sidebar-icon,
+.sidebar-link.active .sidebar-icon {
+  color: #38bdf8;
+}

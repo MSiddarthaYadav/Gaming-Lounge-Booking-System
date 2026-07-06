@@ -1,0 +1,48 @@
+.dashboard-footer {
+  margin-top: 80px;
+  width: calc(100% + 10%);
+  margin-left: -5%;
+  margin-bottom: -2rem;
+  padding: 60px 5% 30px;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, #082f49 0%, #020617 100%);
+  border-top: 1px solid rgba(56, 189, 248, 0.3);
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.5), inset 0 1px 20px rgba(56, 189, 248, 0.15);
+  color: #94a3b8;
+}
+
+.dashboard-footer .footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-bottom: 30px;
+}
+
+.dashboard-footer .footer-section {
+  flex: 1;
+  min-width: 250px;
+}
+
+.dashboard-footer .footer-section h3 {
+  color: #f8fafc;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.dashboard-footer .footer-section p {
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.dashboard-footer .footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 0.85rem;
+  color: #64748b;
+}

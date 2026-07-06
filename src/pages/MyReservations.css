@@ -1,0 +1,404 @@
+.reservations-page .reserve-card {
+  width: 100%;
+  padding: 32px;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 24px;
+  background: rgba(14, 165, 233, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+}
+
+.reservations-page .reserve-card h2 {
+  color: #f8fafc;
+}
+
+.reservations-page .reserve-card > p {
+  color: #cbd5e1;
+  line-height: 1.75;
+}
+
+/* Header Area & Tabs */
+.reservations-header-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.reservations-header-area .header-titles h2,
+.reservations-header-area .header-titles p {
+  margin: 10px 0 0 0;
+}
+
+.reservations-page .filter-label {
+  display: block;
+  margin-bottom: 8px;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.reservations-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 16px;
+  overflow-x: auto;
+}
+
+.res-tab-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #94a3b8;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.res-tab-btn:hover {
+  color: #e2e8f0;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.res-tab-btn.active {
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  box-shadow: 0 4px 15px rgba(56, 189, 248, 0.15);
+}
+
+.tab-section.fade-in {
+  animation: fadeInTab 0.3s ease-in-out;
+}
+
+.reservations-page .status-card {
+  margin-top: 24px;
+  padding: 24px;
+  border-radius: 20px;
+  color: #cbd5e1;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.reservations-page .bookings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.reservations-page .booking-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  align-items: center;
+  padding: 22px;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  border-radius: 22px;
+  background: rgba(14, 165, 233, 0.08);
+}
+
+.reservations-page .booking-card h3 {
+  margin-bottom: 8px;
+  color: #f8fafc;
+}
+
+.reservations-page .booking-card p,
+.reservations-page .booking-card span {
+  color: #cbd5e1;
+}
+
+.reservations-page .booking-username {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.reservations-page .status-tag {
+  justify-self: start;
+  display: inline-flex;
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  color: #dbeafe;
+  font-size: 0.88rem;
+  background: rgba(56, 189, 248, 0.12);
+}
+
+.reservations-page .status-tag.approved {
+  color: #d1fae5;
+  background: rgba(52, 211, 153, 0.14);
+}
+
+.status-tag.rejected,
+.status-tag.cancelled {
+  color: #fee2e2;
+  background: rgba(248, 113, 113, 0.14);
+}
+
+.reservations-page .status-note {
+  margin-top: 14px;
+  margin-bottom: 0;
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.reservations-page .success-note {
+  color: #a7f3d0;
+}
+
+.reservations-page .booking-food {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.reservations-page .booking-food strong {
+  font-size: 0.9rem;
+  color: #38bdf8;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.reservations-page .booking-food ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #cbd5e1;
+  font-size: 0.85rem;
+}
+.admin-cancelled{
+  border:2px solid #ef4444;
+  background:rgba(239,68,68,0.08);
+}
+.reservations-page .booking-food li {
+  margin-bottom: 6px;
+}
+
+.reservations-page .booking-actions {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.reservations-page .cancel-booking-btn {
+  background: rgba(244, 63, 94, 0.1);
+  color: #f43f5e;
+  border: 1px solid rgba(244, 63, 94, 0.3);
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.reservations-page .cancel-booking-btn:hover {
+  background: rgba(244, 63, 94, 0.2);
+  box-shadow: 0 0 15px rgba(244, 63, 94, 0.2);
+}
+
+.booking-card.cancelled {
+  border-color: rgba(248, 113, 113, 0.3);
+  background: rgba(248, 113, 113, 0.05);
+}
+
+.refund-info {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background: rgba(244, 63, 94, 0.1);
+  border: 1px solid rgba(244, 63, 94, 0.2);
+  border-radius: 8px;
+  color: #fca5a5;
+  font-weight: bold;
+  text-align: center;
+}
+/* DatePicker Input Theme Overrides */
+.filter-container .date-picker-wrapper {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+}
+
+.filter-container .date-picker {
+  width: 100%;
+  background: rgba(15, 23, 42, 0.6) url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="%2338bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>') no-repeat right 16px center;
+  background-size: 18px;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  color: #f8fafc;
+  padding: 12px 40px 12px 16px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(5px);
+  box-sizing: border-box;
+}
+
+.filter-container .date-picker::placeholder {
+  color: #94a3b8;
+}
+
+.filter-container .date-picker:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
+}
+
+/* React DatePicker Popup Theme Overrides */
+.react-datepicker {
+  font-family: inherit !important;
+  background-color: #0f172a !important;
+  border: 1px solid rgba(56, 189, 248, 0.3) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6) !important;
+  color: #f8fafc !important;
+}
+
+.react-datepicker__header {
+  background-color: rgba(30, 41, 59, 0.95) !important;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.2) !important;
+  border-top-left-radius: 12px !important;
+  border-top-right-radius: 12px !important;
+}
+
+.react-datepicker__current-month,
+.react-datepicker__day-name {
+  color: #f8fafc !important;
+}
+
+.react-datepicker__day {
+  color: #cbd5e1 !important;
+  border-radius: 50% !important;
+}
+
+.react-datepicker__day:hover {
+  background-color: rgba(56, 189, 248, 0.2) !important;
+  color: #f8fafc !important;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background-color: #38bdf8 !important;
+  color: #0f172a !important;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.4) !important;
+}
+
+/* Cancellation Modal Styles */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.8);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.confirm-dialog {
+  background: #0f172a;
+  border: 1px solid rgba(244, 63, 94, 0.3);
+  border-radius: 20px;
+  padding: 24px 32px;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), 0 0 40px rgba(244, 63, 94, 0.15);
+  animation: slideUpFade 0.3s ease-out;
+  text-align: left;
+}
+
+.confirm-dialog h3 {
+  color: #f8fafc;
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+}
+
+.confirm-dialog p {
+  color: #94a3b8;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.refund-terms {
+  list-style-type: none;
+  padding: 16px;
+  margin: 0 0 24px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.refund-terms li {
+  color: #cbd5e1;
+  margin-bottom: 8px;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.refund-terms li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #38bdf8;
+  font-weight: bold;
+}
+
+.refund-terms li:last-child {
+  margin-bottom: 0;
+}
+
+.confirm-dialog .modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 0;
+}
+
+.modal-btn {
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.modal-btn.cancel {
+  background: rgba(255, 255, 255, 0.05);
+  color: #cbd5e1;
+}
+
+.modal-btn.cancel:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #f8fafc;
+}
+
+.modal-btn.confirm-danger {
+  background: rgba(244, 63, 94, 0.8);
+  color: #fff;
+}
+
+.modal-btn.confirm-danger:hover {
+  background: #f43f5e;
+  box-shadow: 0 0 20px rgba(244, 63, 94, 0.4);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUpFade {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

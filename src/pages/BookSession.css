@@ -1,0 +1,183 @@
+.book-session-page .reserve-card {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 28px;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 24px;
+  background: rgba(14, 165, 233, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+}
+
+.book-session-page .reserve-card h2 {
+  color: #f8fafc;
+}
+
+.book-session-page .reserve-card p {
+  color: #cbd5e1;
+  line-height: 1.75;
+}
+
+.book-session-page .form-row {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.book-session-page .form-label {
+  color: #94a3b8;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.book-session-page .form-select,
+.book-session-page .date-picker {
+  width: 100%;
+  min-height: 64px;
+  padding: 18px 20px;
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 18px;
+  color: #e2e8f0;
+  font-size: 1rem;
+  background: rgba(15, 23, 42, 0.96);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.14);
+  appearance: none;
+}
+
+.book-session-page .form-select option {
+  color: #020617;
+}
+
+.book-session-page .form-select:focus,
+.book-session-page .date-picker:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+.book-session-page .date-picker-wrapper,
+.book-session-page .date-picker-wrapper .react-datepicker__input-container input,
+.book-session-page .react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker__triangle {
+  display: none;
+}
+
+.react-datepicker-popper {
+  z-index: 999;
+}
+
+.react-datepicker {
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 18px;
+  color: #e2e8f0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: rgba(15, 23, 42, 0.96);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.14);
+}
+
+.react-datepicker__header {
+  padding: 10px;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 18px 18px 0 0;
+  background: rgba(56, 189, 248, 0.1);
+}
+
+.react-datepicker__current-month {
+  color: #e2e8f0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.react-datepicker__day-names {
+  border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+  background: rgba(56, 189, 248, 0.05);
+}
+
+.react-datepicker__day-name {
+  width: 2rem;
+  color: #94a3b8;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 2rem;
+}
+
+.react-datepicker__day {
+  width: 2rem;
+  margin: 0.125rem;
+  border-radius: 8px;
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  line-height: 2rem;
+}
+
+.react-datepicker__day:hover {
+  background: rgba(56, 189, 248, 0.1);
+}
+
+.react-datepicker__day--selected {
+  color: #020617;
+  background: #38bdf8;
+}
+
+.react-datepicker__day--keyboard-selected,
+.react-datepicker__day--today {
+  color: #e2e8f0;
+  background: rgba(56, 189, 248, 0.2);
+}
+
+.react-datepicker__day--disabled {
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+.react-datepicker__navigation {
+  top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+}
+
+.react-datepicker__navigation:hover {
+  background: rgba(56, 189, 248, 0.1);
+}
+
+.react-datepicker__navigation-icon::before {
+  border-color: #e2e8f0;
+  border-width: 2px 2px 0 0;
+}
+
+.book-session-page .action-button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 16px 20px;
+  border-radius: 18px;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+}
+
+.book-session-page .message-box {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  color: #e2e8f0;
+  font-weight: 600;
+  background: rgba(15, 23, 42, 0.94);
+}
+
+.book-session-page .message-box.error {
+  border-color: rgba(248, 113, 113, 0.3);
+  background: rgba(244, 63, 94, 0.12);
+}
+
+.book-session-page .message-box.success {
+  border-color: rgba(52, 211, 153, 0.3);
+  background: rgba(34, 197, 94, 0.12);
+}

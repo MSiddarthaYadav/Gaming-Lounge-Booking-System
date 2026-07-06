@@ -1,0 +1,53 @@
+.admin-offers-page .admin-offers-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.add-offer-btn {
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.add-offer-btn:hover { background: #7dd3fc; }
+
+.admin-offers-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  color: #f8fafc;
+}
+.admin-offers-table th, .admin-offers-table td {
+  padding: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: left;
+}
+.type-badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+.type-badge.coupon { background: rgba(56, 189, 248, 0.2); color: #38bdf8; }
+.type-badge.combo { background: rgba(168, 85, 247, 0.2); color: #c084fc; }
+.type-badge.birthday { background: rgba(249, 115, 22, 0.2); color: #f97316; }
+
+.code-tag { font-family: monospace; font-size: 1.1rem; letter-spacing: 1px; }
+.price-tag del { color: #64748b; font-size: 0.9rem; }
+
+.toggle-btn {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+.toggle-btn.on { background: rgba(52, 211, 153, 0.2); color: #34d399; }
+.toggle-btn.off { background: rgba(248, 113, 113, 0.2); color: #f87171; }
+.disabled-row { opacity: 0.6; }
